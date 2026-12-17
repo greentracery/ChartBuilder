@@ -198,3 +198,5 @@ data.append(p10.ScatterData(ac, 'Route A track', 'r'))
 data.append(p10.ScatterData(bc, 'Route B track', 'b'))
 p11.fileToSave(r'result/11_rectangular_map.svg')
 p11.Plot(*data)
+
+print("Done. See charts in '/result' folder")
